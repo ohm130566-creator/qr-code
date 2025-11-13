@@ -1,0 +1,46 @@
+body {
+    background-color: #D5E1EF;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FFFFFF;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    padding: 16px 16px 40px 16px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+    
+}
+
+.QR {
+    width: 288px;
+    height: 288px;
+}
+
+.text-container{
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-size:  22px;
+    line-height:  120%;
+    font-style: normal;
+    color: #1f314f;
+    margin: 24PX 16px 16px 16px;
+}
+
+.gg{
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-size:  15px;
+    line-height:  140%;
+    font-style: normal;
+    color: #68778d;
+    margin: 16px 16px 0PX;
+}
